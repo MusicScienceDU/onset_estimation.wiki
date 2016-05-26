@@ -4,8 +4,14 @@ A host of music research questions such as analysis of tempo, metre and form, de
 
 
 ## Annotation Tools
+* Sonic visualiser
+
 
 ## Computational Tools
+* MIR Toolbox
+* Sonic visualiser
+* Essentia
+* etc.
 
 ## Datasets
 

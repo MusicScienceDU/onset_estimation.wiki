@@ -4,17 +4,19 @@ A host of music research questions such as analysis of tempo, metre and form, de
 
 
 ## Annotation Tools
-* Sonic visualiser
-
+* Sonic Visualiser
 
 ## Computational Tools
-* MIR Toolbox
-* Sonic visualiser
-* Essentia
-* etc.
+* [MIR Toolbox](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mirtoolbox)
+* [Sonic Visualiser](http://www.sonicvisualiser.org)
+* [Essentia](http://essentia.upf.edu)
+* Also Psysound, Marsayas, etc., see [List of Software tools for MIR](http://smcnetwork.org/view/software)
 
 ## Datasets
 
+* [DREANSS: DRum Event ANnotations for Source Separation](http://mtg.upf.edu/download/datasets/dreanss)
+* [Audio Content Analysis Data-sets](http://www.audiocontentanalysis.org/data-sets/)
+
 ## Links
 
-
+* [MIREX Audio Detection Contest](http://www.music-ir.org/mirex/wiki/2011:Audio_Onset_Detection)
